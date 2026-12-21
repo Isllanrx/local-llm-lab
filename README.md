@@ -1,5 +1,7 @@
 # Local LLM Desktop Platform
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Cross-platform desktop interface for interacting with local AI models through the Ollama ecosystem, designed with modular architecture, asynchronous processing and scalable desktop workflows.
 
 The platform provides a unified graphical experience for Windows and Linux environments while abstracting direct interaction with the Ollama CLI.
@@ -184,7 +186,7 @@ Potential platform enhancements:
 
 # License
 
-This project is available under the MIT License.
+This project is available under the [MITNC-1.0 License](LICENSE).
 
 ---
 
